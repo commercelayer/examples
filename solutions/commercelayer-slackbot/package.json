@@ -33,7 +33,7 @@
   },
   "homepage": "https://github.com/commercelayer/examples/solutions/commercelayer-slackbot#readme",
   "dependencies": {
-    "@commercelayer/js-auth": "^8.1.0",
+    "@commercelayer/js-auth": "^8.1.1",
     "@commercelayer/sdk": "^6.58.0",
     "@slack/bolt": "^3.22.0",
     "@supabase/supabase-js": "^2.119.2",
