@@ -12,12 +12,12 @@
   "dependencies": {
     "@commercelayer/js-auth": "^7.4.2",
     "@commercelayer/sdk": "^7.12.1",
-    "@mollie/api-client": "^4.6.0",
-    "hono": "^4.13.19"
+    "@mollie/api-client": "^4.7.0",
+    "hono": "^4.13.23"
   },
   "devDependencies": {
     "@hono/node-server": "^2.1.11",
-    "@types/node": "^25.9.9",
+    "@types/node": "^25.9.12",
     "tsx": "^4.23.15",
     "typescript": "^6.0.3"
   }
