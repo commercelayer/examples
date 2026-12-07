@@ -1,0 +1,5 @@
+overrides:
+  # nodemon (latest 3.1.14, dev-only) depends on minimatch ^10, and every 10.x
+  # release is affected by GHSA-g3hv-75wg-m249; the fix only exists from 11.0.1.
+  # nodemon only calls the stable minimatch() function, which 11.x keeps.
+  minimatch@10: ^11.0.1

@@ -6,8 +6,13 @@ minimumReleaseAgeExclude:
   - contentful@11.12.10
 overrides:
   contentful-import>date-fns: ^2.30.0
+  # Runtime advisory fix: @tailwindcss/typography (latest 0.5.20) pins
+  # postcss-selector-parser to exactly 6.0.10, which is affected by
+  # GHSA-rj75-hqrm-r3gf. No typography release picks up the fix, so force the
+  # patched 6.x line; it stays on the same major, so the API is unchanged.
+  postcss-selector-parser@6: ^6.1.5
   # Advisory fixes for transitive dev-only dependencies (lint + seed-import tooling).
-  # `pnpm audit --prod` is clean, so none of these reach the deployed storefront.
+  # None of these reach the deployed storefront.
   # Each override stays on the same major as the version already resolved, so it is
   # a patch-level bump rather than an API change.
   "@babel/runtime@7": ^7.29.7
